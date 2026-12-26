@@ -14,7 +14,7 @@ categories:
   - música
   - oboe
   - música solista
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para oboe solo, escrita en homenaje a John Cage. Fue estrenada por José Luis Urquieta en 2019.

@@ -14,7 +14,7 @@ description: "Obra para quinteto de vientos, compuesta en 2022 y revisada en 202
 categories:
   - música
   - quinteto de vientos
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para quinteto de vientos, compuesta en 2022 y revisada en 2023. Fue escrita en memoria de György Ligeti en su centenario y estrenada por el Quinteto de Vientos La Serena en 2022.

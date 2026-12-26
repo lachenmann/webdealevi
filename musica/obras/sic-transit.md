@@ -14,7 +14,7 @@ categories:
   - música
   - música de cámara
   - percusión
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para dos percusionistas y piano, dedicada al Ensamble In Evidenza. No registra estreno en el catálogo actual.

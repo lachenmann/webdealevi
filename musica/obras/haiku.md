@@ -14,7 +14,7 @@ categories:
   - música
   - percusión
   - música de cámara
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para dos percusionistas, compuesta en 2006 y revisada en 2008. No registra estreno en el catálogo actual.

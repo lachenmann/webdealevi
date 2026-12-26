@@ -15,7 +15,7 @@ categories:
   - música
   - oboe
   - música solista
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para oboe solo, dedicada a José Luis Urquieta. Fue estrenada por Francisco Naranjo en 2005.

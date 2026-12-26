@@ -14,7 +14,7 @@ description: "Obra para cuarteto de maderas de 2018, dedicada a Catalina Mancill
 categories:
   - música
   - música de cámara
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para cuarteto de maderas, dedicada a Catalina Mancilla. Fue estrenada por Nuevo Cuarteto en 2018.

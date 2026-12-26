@@ -30,3 +30,7 @@ Salvo instrucción autoral explícita en contrario, las nuevas obras literarias 
 - No se reescriben retroactivamente concesiones de licencia ya otorgadas en otras colecciones o publicaciones externas.
 
 Esta política se aplica desde ALEVI-WEB-0008 a la nueva expansión literaria y, por instrucción autoral expresa, a *La Muerte de Nicanor*.
+
+## Licencia musical pública por defecto
+
+Por decisión del autor (26 de diciembre de 2026), las partituras de sus obras y transcripciones se publican bajo **Creative Commons Atribución–NoComercial–CompartirIgual 4.0 Internacional (`CC BY-NC-SA 4.0`)**. Las nueve obras del catálogo estaban antes bajo `CC BY 4.0`; los permisos ya obtenidos con esa licencia se mantienen.

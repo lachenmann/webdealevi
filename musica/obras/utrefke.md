@@ -16,7 +16,7 @@ categories:
   - música
   - contrabajo
   - música solista
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para contrabajo solo, compuesta entre 2006 y 2008 y dedicada a Miguel Peña Carreño y Luisa Jiménez Cea. Fue estrenada por Carlos Arenas en 2008.

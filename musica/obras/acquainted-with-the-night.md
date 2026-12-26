@@ -15,7 +15,7 @@ description: "Obra de 2023 basada en el poema homónimo de Robert Frost, comisio
 categories:
   - música
   - música de cámara
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para cuarteto de maderas y corno obligato, basada en el poema homónimo de Robert Frost. Fue comisionada por la Asociación Cultural Mismar con financiamiento del Ministerio de las Culturas, las Artes y el Patrimonio y estrenada por el Quinteto de Vientos La Serena en 2024.

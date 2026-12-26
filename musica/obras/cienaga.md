@@ -18,7 +18,7 @@ categories:
   - música
   - órgano
   - música solista
-license: "CC BY 4.0"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Obra para órgano, compuesta entre 2005 y 2006 y dedicada a Edgardo Campos. Fue estrenada por él en 2006.
