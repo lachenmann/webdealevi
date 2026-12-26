@@ -12,6 +12,7 @@ license: "© Alevi Peña"
 ---
 
 ::: {.indice-poemas .numeros}
+[Preludio](#preludio)
 [I](#i)
 [II](#ii)
 [III](#iii)
@@ -20,6 +21,16 @@ license: "© Alevi Peña"
 :::
 
 ::::: {.poemario .cantos}
+:::: {.hoja .preludio}
+## PRELUDIO {#preludio}
+
+La presente obra es multidimensional. No solo por ser tres las disciplinas artísticas que se conjugan en su creación, sino también por ser múltiples y profundas las capas de significado que la componen y diversas las realidades que la han gestado. Otra forma de decirlo sería que es una sola gran obra tripartita, o bien tres obras que confluyen en la misma; múltiples gestos en un solo gesto; múltiples presencias en una sola. El primero de aquellos gestos, rotundo y germinal, fue el de Mauricio Álvarez, quien, cual ataque y resonancia, dio el título a la obra musical de Esteban Correa. Luego, título y obra resonaron en el espíritu de Alevi Peña Jiménez, el que a su vez quiso darle palabras a esa potencia inmensa y llevarla al verso bajo el mismo título. En última instancia, título, música y poema hallaron eco en Alberto Saavedra, quien, tinta sobre papel, ha sido capaz con su trazo de darle forma e imagen a lo intangible. Es aquí donde los gestos confluyen, es aquí donde se plasma lo inmenso en lo limitado. Tal vez *Los Cantos del Secano* nunca termine de hallar nuevas formas, y siga nombrando a otras visiones. Quizá —tal como ocurre en este territorio— sus senderos sean interminables.
+
+::: {.derecha}
+LOS AUTORES
+:::
+::::
+
 :::: {.hoja}
 | *a Esteban Correa, en amistad*
 | *y en reconocimiento a su obra homónima*
