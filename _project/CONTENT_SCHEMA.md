@@ -207,3 +207,5 @@ Campos opcionales:
 - `subtitle` es la nota que aparece junto al título en los índices ("Poemario, Editores Fantasmas", "Prólogo").
 - Los cuatro poemarios declaran `license: "© Alevi Peña"` y no una licencia Creative Commons, por el proyecto de poesía reunida.
 - En los poemarios, cada `:::: {.hoja}` es una página del libro.
+
+`transcription` usa los mismos campos que `musical-work` y añade `composer`, el autor de la obra original. Se publica en `musica/transcripciones/`.

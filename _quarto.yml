@@ -7,6 +7,7 @@ project:
     - sobre/*.md
     - musica/*.md
     - musica/obras/*.md
+    - musica/transcripciones/*.md
     - literatura/*.md
     - literatura/poesia/*.md
     - literatura/narrativa/*.md

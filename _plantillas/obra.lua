@@ -33,6 +33,7 @@ function LineBlock(lb)
 end
 local volver = {
   ["musical-work"] = { "/musica/", "Música" },
+  transcription = { "/musica/", "Música" },
   workshop = { "/talleres/", "Talleres" },
 }
 for _, t in ipairs { "short-story", "essay", "poem", "poetry-book", "note", "translation" } do
