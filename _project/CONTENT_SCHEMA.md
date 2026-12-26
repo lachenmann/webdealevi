@@ -199,3 +199,11 @@ Campos opcionales:
 - Las dependencias externas relevantes se registran para QA y preservación futura.
 - Una aplicación inspirada en una fuente histórica no se describe como reconstrucción fiel o edición digital crítica salvo que exista documentación que lo sostenga.
 - Los HTML/JS autónomos pueden permanecer como recursos estáticos aunque Quarto gestione su capa editorial.
+
+# Tipos añadidos en el rediseño de diciembre de 2026
+
+`poetry-book`, `poem`, `note` y `translation` usan los campos `title`, `subtitle`, `type`, `status`, `author`, `year`, `description` y `license`.
+
+- `subtitle` es la nota que aparece junto al título en los índices ("Poemario, Editores Fantasmas", "Prólogo").
+- Los cuatro poemarios declaran `license: "© Alevi Peña"` y no una licencia Creative Commons, por el proyecto de poesía reunida.
+- En los poemarios, cada `:::: {.hoja}` es una página del libro.

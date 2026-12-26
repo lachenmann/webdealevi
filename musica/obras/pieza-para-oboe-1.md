@@ -20,4 +20,8 @@ license: "CC BY 4.0"
 
 Obra para oboe solo, dedicada a José Luis Urquieta. Fue estrenada por Francisco Naranjo en 2005.
 
-[**Abrir partitura PDF**](../../partituras/piezaob1.pdf)
+::: {.partitura}
+[![Una página de la partitura de Pieza para oboe Nº 1](/assets/partituras/pieza-para-oboe-1.webp){width="1500" height="1159"}](../../partituras/piezaob1.pdf)
+:::
+
+[Abrir la partitura completa (PDF)](../../partituras/piezaob1.pdf)

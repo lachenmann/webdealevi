@@ -1,0 +1,11 @@
+/*-- scss:defaults --*/
+$papel: #10191d;
+$tinta: #e4ebe8;
+$tinta-2: #9db0ad;
+$filete: #2c3c41;
+$cardenillo: #7cc9b4;
+$pliego: #18242a;
+
+/*-- scss:rules --*/
+.pentagrama img { filter: invert(1); mix-blend-mode: screen; opacity: .85; }
+.partitura img { filter: brightness(.92); }

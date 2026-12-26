@@ -1,0 +1,213 @@
+/*-- scss:defaults --*/
+// Papel frío, tinta ferrogálica y cardenillo (el verde del cobre).
+$papel: #f8faf8 !default;
+$tinta: #17242b !default;
+$tinta-2: #51626a !default;
+$filete: #cbd5d2 !default;
+$cardenillo: #11695a !default;
+$pliego: #edf2ef !default;
+
+$body-bg: $papel !default;
+$body-color: $tinta !default;
+$link-color: $cardenillo !default;
+$primary: $cardenillo !default;
+$navbar-bg: $papel !default;
+$navbar-fg: $tinta !default;
+$navbar-hl: $cardenillo !default;
+$footer-bg: $papel !default;
+$footer-fg: $tinta-2 !default;
+$font-family-sans-serif: "Alegreya Sans", "Gill Sans", sans-serif !default;
+$font-family-serif: "Alegreya", "Iowan Old Style", Georgia, serif !default;
+$font-family-base: $font-family-serif !default;
+$headings-font-family: $font-family-serif !default;
+$headings-font-weight: 450 !default;
+$font-size-root: 20px !default;
+$border-radius: 0 !default;
+$enable-shadows: false !default;
+
+/*-- scss:rules --*/
+@each $f in (normal, italic) {
+  @font-face { font-family: "Alegreya"; font-style: $f; font-weight: 400 900; font-display: swap;
+    src: url("/assets/fuentes/alegreya-latin-ext-wght-#{$f}.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Alegreya"; font-style: $f; font-weight: 400 900; font-display: swap;
+    src: url("/assets/fuentes/alegreya-latin-wght-#{$f}.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+}
+@each $w in (400, 500, 700) {
+  @font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: $w; font-display: swap;
+    src: url("/assets/fuentes/alegreya-sans-latin-ext-#{$w}-normal.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF; }
+  @font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: $w; font-display: swap;
+    src: url("/assets/fuentes/alegreya-sans-latin-#{$w}-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+}
+
+:root { --papel: #{$papel}; --tinta: #{$tinta}; --tinta-2: #{$tinta-2}; --filete: #{$filete}; --acento: #{$cardenillo}; --pliego: #{$pliego};
+  --margen: clamp(1.1rem, 5vw, 4.5rem); --medida: 33rem; }
+
+body { font-size: 1rem; line-height: 1.55; font-feature-settings: "kern", "liga", "onum"; text-rendering: optimizeLegibility; }
+a { text-decoration-thickness: 1px; text-underline-offset: .18em; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 4px; }
+::selection { background: var(--acento); color: var(--papel); }
+
+// Cabecera del sitio
+#quarto-header { border: 0; }
+.navbar { padding: 1.1rem 0 .6rem; font-family: $font-family-sans-serif; font-size: .95rem; }
+.navbar { --bs-navbar-padding-x: 0; }
+#quarto-header .navbar-container { max-width: none; padding: 0 var(--margen) !important; margin: 0; }
+@media (max-width: 991px) { .quarto-navbar-tools { margin-left: auto; margin-right: 1rem; } }
+.navbar-brand, .navbar-title { font-family: $font-family-serif; font-size: 1.3rem; font-weight: 500; }
+.navbar-title { margin: 0; }
+.navbar-brand-container { margin-left: 0 !important; padding-left: 0 !important; }
+.navbar-brand { margin: 0; padding-left: 0; }
+.navbar .nav-link { padding-inline: .7rem !important; }
+.navbar .nav-link.active { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .4em; }
+#quarto-search .aa-DetachedSearchButton, .navbar #quarto-search { color: var(--tinta); }
+
+// Cuerpo
+#quarto-content.page-columns { padding-top: 0; }
+#quarto-content main.content { margin-top: 0; padding-bottom: 5rem; }
+body:not(.portada) #quarto-content.page-columns.page-rows-contents,
+#quarto-content.page-columns { display: block; }
+#quarto-content > main { max-width: none; margin-inline: 0; padding-inline: var(--margen); }
+#quarto-margin-sidebar, #quarto-sidebar-glass { display: none; }
+#title-block-header.cabecera { margin: clamp(2.5rem, 8vh, 5rem) 0 clamp(2.2rem, 7vh, 4.2rem); }
+.portada .navbar-brand-container { visibility: hidden; }
+.cabecera h1.title { font-size: clamp(2.5rem, 6.4vw, 5rem); line-height: 1; letter-spacing: -.018em; font-weight: 420; margin: 0; max-width: 16ch; text-wrap: balance; }
+.cabecera .subtitle { font-family: $font-family-sans-serif; font-size: 1.05rem; color: var(--tinta-2); margin: 1.1rem 0 0; }
+.subtitle main h2, main h3 { font-weight: 480; }
+main h2 { font-size: 1.75rem; line-height: 1.15; border: 0; padding: 0; margin: 3.5rem 0 1rem; letter-spacing: -.005em; }
+main h3 { font-size: 1.25rem; margin: 2.2rem 0 .6rem; }
+main > p, main > section > p, main > section > ul, main > section > section > p, main > section > section > ul { max-width: var(--medida); }
+.entrada > p { font-size: 1.25rem; line-height: 1.45; max-width: 30rem; }
+
+// Índices: como la tabla de materias de un libro
+.indice { list-style: none; padding: 0; margin: 0; max-width: 58rem; }
+.indice li { border-top: 1px solid var(--filete); margin: 0; }
+.indice li:last-child { border-bottom: 1px solid var(--filete); }
+.indice a { display: grid; grid-template-columns: 5.2rem minmax(0, 1.25fr) minmax(0, 1fr); gap: 0 1.2rem; align-items: baseline; padding: .62rem 0 .68rem; color: var(--tinta); text-decoration: none; }
+.indice-anio { color: var(--tinta-2); font-feature-settings: "onum", "tnum"; }
+.indice-titulo { font-size: 1.32rem; line-height: 1.2; }
+.indice-nota { font-family: $font-family-sans-serif; font-size: .92rem; color: var(--tinta-2); }
+.indice a:hover .indice-titulo, .indice a:focus-visible .indice-titulo { color: var(--acento); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+.quarto-listing { padding: 0; }
+.listing-no-matching { display: none; }
+.dos-paginas { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: 0 2rem; margin-top: 3.5rem; }
+.dos-paginas > h2, .dos-paginas > section > h2 { margin-top: .3rem; }
+section.fila { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); gap: 0 2.5rem; margin: 0 0 4rem; }
+section.fila > h2 { margin: .45rem 0 1rem; }
+section.fila > :not(h2) { grid-column: 2; }
+section.fila > p { margin: 1.1rem 0 0; }
+
+// Verso
+.versos { display: block; }
+.v { display: block; padding-left: calc(var(--s, 0) * .25em + 2.2em); text-indent: -2.2em; }
+.v.largo { padding-left: calc(var(--s, 0) * .25em); text-indent: 0; }
+.v.blanco { height: 1.5em; }
+.derecha { text-align: right; }
+.derecha .v { padding-left: 0; text-indent: 0; }
+.poema { font-size: 1.12rem; line-height: 1.5; max-width: 34rem; }
+.poemario { font-size: 1.08rem; line-height: 1.48; }
+.poemario .hoja { max-width: 36rem; margin: 0; padding: 0 0 5.5rem; }
+.poemario h2 { font-size: 1.3rem; margin: 0 0 1.2rem; scroll-margin-top: 1.5rem; }
+.poemario h2:not(:first-child) { margin-top: 4rem; }
+.poemario section { margin: 0; }
+.paginas .hoja, .estelas .hoja { border-top: 1px solid var(--filete); padding-block: 3.2rem 6rem; }
+// Cuaderno de movimiento: cada página, una estela
+.estelas .hoja { min-height: 78vh; display: grid; align-content: center; margin-left: clamp(0rem, 14vw, 15rem); padding-block: 5rem; }
+.indice-poemas { max-width: 46rem; margin: 0 0 4.5rem; }
+.indice-poemas p { max-width: none; margin: 0; display: flex; flex-wrap: wrap; gap: .1rem 0; }
+.indice-poemas a { color: var(--tinta-2); text-decoration: none; padding: .22rem .5rem .22rem 0; }
+.indice-poemas a:hover { color: var(--acento); text-decoration: underline; }
+details.indice-poemas { padding: 0; }
+details.indice-poemas summary { font-family: $font-family-sans-serif; color: var(--acento); cursor: pointer; width: fit-content; }
+details.indice-poemas[open] summary { margin-bottom: .8rem; }
+.indice-poemas.numeros a { min-width: 4.6rem; }
+.indice-poemas.titulos p { display: block; columns: 2; column-gap: 2rem; }
+.indice-poemas.titulos a { display: block; break-inside: avoid; line-height: 1.3; }
+
+// Prosa
+.literary-work, .workshop-summary, .prosa { max-width: var(--medida); }
+.literary-work > p { margin: 0; text-indent: 1.4em; hyphens: auto; }
+.literary-work > p:first-child, .literary-work > :not(p) + p, .literary-work > p:has(> em:only-child) + p { text-indent: 0; }
+.literary-work > p:first-of-type:has(> em:only-child) { text-align: right; margin-bottom: 2rem; }
+.literary-work > :is(.cita-verso, blockquote, .derecha, h2, h3) { margin-block: 1.6rem; }
+.cita-verso { padding-left: 1.4em; line-height: 1.45; }
+.centrada .versos { width: fit-content; margin-inline: auto; }
+blockquote.blockquote { border: 0; color: inherit; font-size: 1rem; padding: 0 0 0 1.4em; }
+#footnotes, .footnotes { max-width: var(--medida); font-size: .88rem; line-height: 1.45; margin-top: 3.5rem; }
+.footnotes hr, #footnotes hr { width: 6rem; border-color: var(--tinta-2); }
+.colofon { max-width: var(--medida); margin-top: 4.5rem; padding-top: 1rem; border-top: 1px solid var(--filete); font-family: $font-family-sans-serif; font-size: .92rem; color: var(--tinta-2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 2rem; }
+.colofon p { margin: 0; }
+
+// Música
+.partitura { margin: 2.2rem 0; max-width: 58rem; }
+.partitura p { margin: 0; max-width: none; }
+.partitura img { display: block; width: 100%; height: auto; border: 1px solid var(--filete); background: #fff; }
+.partitura.alta img { max-width: 36rem; }
+.partitura figcaption, .partitura .nota { font-family: $font-family-sans-serif; font-size: .92rem; color: var(--tinta-2); margin-top: .5rem; }
+audio { width: min(100%, 33rem); display: block; margin: .8rem 0; }
+
+// Portada: el libro abierto
+.libro { display: grid; grid-template-columns: 1fr 1fr; min-height: min(41rem, calc(100vh - 6.5rem)); margin: 1rem 0 0; }
+.libro > div { padding-block: clamp(1.5rem, 5vh, 3.5rem); display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; }
+.libro-izq { padding-right: var(--margen); }
+.libro-der { padding-left: var(--margen); border-left: 1px solid var(--filete);
+  background: linear-gradient(to right, var(--pliego), transparent 5rem); }
+.libro .nombre { font-size: clamp(3.6rem, 10.2vw, 9.2rem); line-height: .86; letter-spacing: -.03em; font-weight: 400; margin: 0 0 0 -.04em; }
+.libro-izq p:not(.nombre) { font-size: 1.25rem; line-height: 1.42; max-width: 25rem; margin: 0; text-wrap: pretty; }
+.libro-poema { font-size: clamp(1.15rem, 1.75vw, 1.5rem); line-height: 1.42; min-height: 17.5em; }
+.libro-poema .numeral { font-size: 1em; margin: 0 0 1.42em; color: var(--acento); }
+.libro-pie { font-family: $font-family-sans-serif; font-size: .95rem; color: var(--tinta-2); display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; align-items: center; }
+.boton { font: 500 1rem/1 $font-family-sans-serif; color: var(--papel); background: var(--tinta); border: 0; padding: .8rem 1.15rem .85rem; cursor: pointer; }
+.boton:hover { background: var(--acento); }
+.boton[disabled] { opacity: .6; cursor: wait; }
+.pentagrama { margin: 0 calc(var(--margen) * -1) 5rem; border-block: 1px solid var(--filete); padding: 1.6rem 0 1.2rem; overflow: hidden; }
+.pentagrama img { display: block; height: clamp(8rem, 17vw, 15rem); width: auto; max-width: none; mix-blend-mode: multiply; }
+.pentagrama p { font-family: $font-family-sans-serif; font-size: .92rem; color: var(--tinta-2); margin: .6rem var(--margen) 0; max-width: none; }
+
+// Laboratorios
+.laboratorios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--filete); }
+.laboratorios > a { color: var(--tinta); text-decoration: none; padding: 1.6rem 1.8rem 1.6rem 0; }
+.laboratorios > a + a { padding-left: 1.8rem; border-left: 1px solid var(--filete); }
+.laboratorios svg { width: 100%; height: 12rem; display: block; margin-bottom: 1.2rem; fill: none; stroke: var(--tinta); stroke-width: 1.2; }
+.laboratorios svg .ac { stroke: var(--acento); stroke-width: 2.2; }
+.laboratorios svg .punto { fill: var(--acento); stroke: none; }
+.laboratorios h3 { margin: 0 0 .4rem; font-size: 1.4rem; }
+.laboratorios p { font-size: .98rem; line-height: 1.45; margin: 0; color: var(--tinta-2); }
+.laboratorios > a:hover h3 { color: var(--acento); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+
+// Pie
+.nav-footer { font-family: $font-family-sans-serif; font-size: .92rem; padding: 1.4rem var(--margen) 2rem !important; border-top: 1px solid var(--filete) !important; }
+.nav-footer .nav-footer-right a { margin-left: 1.2rem; }
+
+@media (max-width: 860px) {
+  .libro { grid-template-columns: 1fr; min-height: 0; }
+  .libro-izq { padding-right: 0; }
+  .libro-der { padding-left: 0; border-left: 0; border-top: 1px solid var(--filete); background: linear-gradient(to bottom, var(--pliego), transparent 4rem); margin-inline: calc(var(--margen) * -1); padding-inline: var(--margen); }
+  .libro .nombre { font-size: 23vw; }
+  section.fila { display: block; margin-bottom: 3rem; }
+  .indice a { grid-template-columns: 4.4rem minmax(0, 1fr); padding-block: .75rem .8rem; }
+  .indice-nota { grid-column: 2; }
+  .laboratorios { grid-template-columns: 1fr; }
+  .laboratorios > a, .laboratorios > a + a { padding: 1.4rem 0; border-left: 0; }
+  .laboratorios > a + a { border-top: 1px solid var(--filete); }
+  .estelas .hoja { margin-left: 0; min-height: 70vh; }
+  .indice-poemas.titulos p { columns: 1; }
+  .nav-footer { text-align: left; }
+}
+@media (max-width: 600px) { :root { font-size: 18px; } }
+@media print { #quarto-header, .nav-footer, .colofon a, .indice-poemas { display: none; } .estelas .hoja { min-height: 0; } }
+// Las notas van antes del colofón
+main.content:has(> #quarto-appendix) { display: flex; flex-direction: column; }
+main.content > .colofon { order: 9; width: 100%; }
+#quarto-appendix { border: 0; padding: 0; margin-top: 3.5rem; background: none; font-size: 1rem; max-width: var(--medida); }
+#quarto-appendix > * { padding-inline: 0 !important; }
+#quarto-appendix .quarto-appendix-heading { font-size: 1.1rem; line-height: 1.3; }
+#quarto-appendix #footnotes { margin-top: 0; }
+#quarto-reuse { display: none; }
+main.content:has(#quarto-reuse):not(:has(#footnotes)) #quarto-appendix { display: none; }
+.entrada { margin-bottom: 3rem; }
+.poemario .versos + h2, .poemario .versos + section > h2 { margin-top: 4rem; }
+#quarto-header > .navbar { padding-inline: 0 !important; }

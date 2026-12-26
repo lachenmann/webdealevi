@@ -19,4 +19,8 @@ license: "CC BY 4.0"
 
 Obra para oboe solo, escrita en homenaje a John Cage. Fue estrenada por José Luis Urquieta en 2019.
 
-[**Abrir partitura PDF**](../../partituras/intermezzo1.pdf)
+::: {.partitura}
+[![Una página de la partitura de Intermezzo I](/assets/partituras/intermezzo-i.webp){width="1500" height="971"}](../../partituras/intermezzo1.pdf)
+:::
+
+[Abrir la partitura completa (PDF)](../../partituras/intermezzo1.pdf)

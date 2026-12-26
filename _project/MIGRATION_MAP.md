@@ -131,3 +131,10 @@ Estado: implementado en `quarto-v2`; pendiente de gate local y QA visual respons
 ## Restricción de publicación
 
 No modificar Pages, DNS, dominio ni `main` durante esta fase. Todo trabajo continúa en `quarto-v2` hasta superar QA editorial, render, enlaces y recursos.
+
+## Rediseño de diciembre de 2026
+
+- 17 textos incorporados desde alevipena.blogspot.com. La comparación automática del texto y las sangrías no arrojó diferencias. Falta cotejarlos con la bóveda, que es la fuente canónica.
+- `/investigacion/` redirige a `/literatura/`. Las demás direcciones se conservan.
+- La reseña biográfica pasa de la portada a `/sobre/`.
+- La fuente pública pasa de `quarto-v2` a `main`.

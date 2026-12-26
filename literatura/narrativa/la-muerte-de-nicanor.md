@@ -1,5 +1,6 @@
 ---
 title: "La Muerte de Nicanor"
+subtitle: "Cuento"
 type: short-story
 status: published
 author: "Alevi Peña"

@@ -1,27 +1,23 @@
-# webdealevi
+# alevipena.cl
 
-Repositorio público de `alevipena.cl`.
+Sitio personal de Alevi Peña, hecho con Quarto y Markdown.
 
-## Migración Quarto
+## Añadir un texto
 
-La rama `quarto-v2` contiene la reingeniería progresiva del sitio con Quarto y Markdown compatible con Obsidian.
+1. Crea un `.md` en la carpeta que corresponda: `literatura/poesia`, `literatura/ensayo`, `literatura/narrativa`, `literatura/apuntes`, `literatura/traduccion` o `musica/obras`.
+2. Copia el encabezado de una pieza del mismo tipo (`title`, `subtitle`, `type`, `year`, `description`, `license`). Los campos están en `_project/CONTENT_SCHEMA.md`.
+3. Narrativa, ensayos, apuntes, traducciones y obras musicales aparecen solos en su índice, ordenados por año. Los poemarios, los poemas y los talleres se añaden a la lista que encabeza `literatura/index.md` o `talleres/index.md`.
 
-Baseline pre-Quarto:
+Los versos se escriben con `| ` al comienzo de cada línea; los espacios que siguen conservan la sangría.
 
-`780d9fcac3d4ae5aa1941a755299b8d13fa45428` (`webdealevi 0.7.7`)
-
-Reglas de esta fase:
-
-- `main` conserva el sitio público actual.
-- `quarto-v2` es la rama de migración.
-- El contenido público nuevo se escribirá preferentemente en Markdown estándar.
-- Los PDF, MP3 y aplicaciones HTML/JavaScript existentes se preservan como recursos estáticos.
-- `_site/` es salida generada y no se versiona en esta etapa.
-
-Render local:
+## Ver el sitio en el computador
 
 ```bash
-quarto render
+quarto preview
 ```
 
-La salida esperada se genera en `_site/`.
+## Publicación
+
+Cada cambio en `main` se publica en `gh-pages`. Los laboratorios de `aplicaciones/` son independientes del diseño y se copian tal cual.
+
+Las versiones anteriores del sitio y las ramas de trabajo antiguas están en las etiquetas `archivo/*`.

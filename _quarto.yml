@@ -3,18 +3,23 @@ project:
   output-dir: _site
   render:
     - index.md
+    - 404.md
+    - sobre/*.md
     - musica/*.md
     - musica/obras/*.md
     - literatura/*.md
+    - literatura/poesia/*.md
     - literatura/narrativa/*.md
     - literatura/ensayo/*.md
+    - literatura/apuntes/*.md
+    - literatura/traduccion/*.md
     - matematicas/*.md
     - talleres/*.md
-    - investigacion/*.md
     - aplicaciones/index.md
   resources:
     - "CNAME"
     - "aplicaciones/**"
+    - "assets/**"
     - "audio/**"
     - "cuentos/**"
     - "partituras/**"
@@ -23,44 +28,46 @@ project:
 website:
   title: "Alevi Peña"
   site-url: "https://alevipena.cl"
-  description: "Archivo autoral de música, literatura, matemáticas, investigación y herramientas digitales."
+  description: "Poesía, narrativa, ensayo, música escrita y laboratorios de Alevi Peña."
+  image: assets/tarjeta.png
+  open-graph:
+    locale: es_CL
+  twitter-card: true
   navbar:
-    background: "#0b0f14"
-    foreground: "#f2f5f7"
-    pinned: true
+    pinned: false
     collapse-below: lg
     search: true
-    left:
-      - href: index.md
-        text: Inicio
-      - href: musica/index.md
-        text: Música
+    right:
       - href: literatura/index.md
         text: Literatura
+      - href: musica/index.md
+        text: Música
       - href: matematicas/index.md
         text: Matemáticas
-      - href: investigacion/index.md
-        text: Investigación
+      - href: aplicaciones/index.md
+        text: Laboratorios
       - href: talleres/index.md
         text: Talleres
-      - href: aplicaciones/index.md
-        text: Aplicaciones
-  back-to-top-navigation: true
+      - href: sobre/index.md
+        text: Sobre mí
   page-footer:
-    background: "#0b0f14"
-    foreground: "#aeb8c2"
-    border: true
-    left: "© Alevi Peña"
-    right: "Licencias indicadas en cada obra o recurso."
+    border: false
+    left: "Alevi Peña, La Serena, Chile. Cada obra indica su propia licencia."
+    right: "[Blog](https://alevipena.blogspot.com/) [Matemática Abierta](https://matematicaabierta.cl/)"
 
 lang: es
 
 format:
   html:
-    theme: darkly
-    css:
-      - styles.css
-      - section-index.css
-      - literature.css
-      - section-layout.css
+    theme:
+      light: [default, _plantillas/alevi.scss]
+      dark: [default, _plantillas/alevi.scss, _plantillas/oscuro.scss]
+    template-partials:
+      - _plantillas/title-block.html
+    filters:
+      - _plantillas/obra.lua
+    include-after-body:
+      - _plantillas/abrir-libro.html
     toc: false
+    anchor-sections: false
+    code-copy: false

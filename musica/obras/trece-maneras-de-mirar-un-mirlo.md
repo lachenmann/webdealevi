@@ -19,4 +19,8 @@ license: "CC BY 4.0"
 
 Obra para cuarteto de maderas, dedicada a Catalina Mancilla. Fue estrenada por Nuevo Cuarteto en 2018.
 
-[**Abrir partitura PDF**](../../partituras/mirlo.pdf)
+::: {.partitura}
+[![Una página de la partitura de Trece maneras de mirar un mirlo](/assets/partituras/trece-maneras-de-mirar-un-mirlo.webp){width="1500" height="1060"}](../../partituras/mirlo.pdf)
+:::
+
+[Abrir la partitura completa (PDF)](../../partituras/mirlo.pdf)

@@ -20,4 +20,8 @@ license: "CC BY 4.0"
 
 Obra para cuarteto de maderas y corno obligato, basada en el poema homónimo de Robert Frost. Fue comisionada por la Asociación Cultural Mismar con financiamiento del Ministerio de las Culturas, las Artes y el Patrimonio y estrenada por el Quinteto de Vientos La Serena en 2024.
 
-[**Abrir partitura PDF**](../../partituras/awtn.pdf)
+::: {.partitura .alta}
+[![Una página de la partitura de Acquainted with the night](/assets/partituras/acquainted-with-the-night.webp){width="1278" height="1650"}](../../partituras/awtn.pdf)
+:::
+
+[Abrir la partitura completa (PDF)](../../partituras/awtn.pdf)

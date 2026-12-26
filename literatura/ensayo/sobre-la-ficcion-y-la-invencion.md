@@ -1,8 +1,11 @@
 ---
 title: "Sobre la ficción y la invención"
+subtitle: "Ensayo"
 type: essay
 status: published
 author: "Alevi Peña"
+year: 2017
+revision-year: 2025
 description: "Ensayo sobre los límites entre realidad y ficción y una concepción de la invención como hallazgo, vinculada con la imaginación y la tradición alquímica."
 categories: [literatura, ensayo, ficción, imaginación]
 license: "CC BY-NC-ND 4.0"

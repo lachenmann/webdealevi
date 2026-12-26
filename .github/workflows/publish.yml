@@ -1,9 +1,9 @@
+name: Publicar el sitio
+
 on:
   workflow_dispatch:
   push:
-    branches: quarto-v2
-
-name: Quarto Publish
+    branches: main
 
 jobs:
   build-deploy:
@@ -11,14 +11,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-
-      - name: Render and Publish
-        uses: quarto-dev/quarto-actions/publish@v2
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.6.42
+      - uses: quarto-dev/quarto-actions/publish@v2
         with:
           target: gh-pages
         env:

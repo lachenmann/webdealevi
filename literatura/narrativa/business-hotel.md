@@ -1,5 +1,6 @@
 ---
 title: "Business Hotel"
+subtitle: "Cuento"
 type: short-story
 status: published
 author: "Alevi Peña"

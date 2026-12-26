@@ -1,0 +1,31 @@
+<script>
+(() => {
+  const btn = document.getElementById('abrir-libro');
+  if (!btn) return;
+  const caja = document.getElementById('libro-poema');
+  let hojas = null, actual = 'i';
+  btn.hidden = false;
+  btn.addEventListener('click', async () => {
+    btn.disabled = true;
+    try {
+      if (!hojas) {
+        const r = await fetch('/literatura/poesia/de-material-ligero.html');
+        if (!r.ok) throw new Error(r.status);
+        const d = new DOMParser().parseFromString(await r.text(), 'text/html');
+        hojas = [...d.querySelectorAll('.poemario h2')].map(h => {
+          const n = [];
+          for (let e = h.nextElementSibling; e && e.tagName !== 'H2'; e = e.nextElementSibling)
+            if (e.classList.contains('versos')) n.push(e);
+          return { id: h.id || h.parentElement.id, num: h.textContent.trim(), versos: n[0] };
+        }).filter(x => x.versos && /^[IVXLC]+$/.test(x.num));
+      }
+      let h; do { h = hojas[Math.floor(Math.random() * hojas.length)]; } while (h.id === actual);
+      actual = h.id;
+      const num = document.createElement('p'); num.className = 'numeral'; num.textContent = h.num;
+      caja.replaceChildren(num, document.importNode(h.versos, true));
+      document.getElementById('libro-enlace').href = '/literatura/poesia/de-material-ligero.html#' + h.id;
+    } catch (e) { location.href = '/literatura/poesia/de-material-ligero.html'; }
+    btn.disabled = false;
+  });
+})();
+</script>

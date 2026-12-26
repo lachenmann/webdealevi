@@ -1,57 +1,78 @@
 ---
 title: "Literatura"
-description: "Narrativa, poesía, ensayo y teatro de Alevi Peña."
-page-layout: full
+description: "Poesía, narrativa, ensayos, apuntes y traducciones de Alevi Peña."
+aliases:
+  - /investigacion/index.html
+listing:
+  - id: poemarios
+    contents:
+      - poesia/cuaderno-de-movimiento.md
+      - poesia/de-material-ligero.md
+      - poesia/baja-visibilidad.md
+      - poesia/los-cantos-del-secano.md
+    sort: "year desc"
+    template: ../_plantillas/indice.ejs
+    sort-ui: false
+    filter-ui: false
+  - id: poemas
+    contents:
+      - poesia/alba-interior.md
+      - poesia/caballo-de-sol.md
+      - poesia/sextina-al-conde-de-oxford.md
+    sort: "year desc"
+    template: ../_plantillas/indice.ejs
+    sort-ui: false
+    filter-ui: false
+  - id: narrativa
+    contents:
+      - narrativa/*.md
+    sort: "year desc"
+    template: ../_plantillas/indice.ejs
+    sort-ui: false
+    filter-ui: false
+  - id: ensayos
+    contents:
+      - ensayo/*.md
+    sort: "year desc"
+    template: ../_plantillas/indice.ejs
+    sort-ui: false
+    filter-ui: false
+  - id: apuntes
+    contents:
+      - apuntes/*.md
+      - traduccion/*.md
+    sort: "year desc"
+    template: ../_plantillas/indice.ejs
+    sort-ui: false
+    filter-ui: false
 ---
 
-<div class="section-index">
+:::: {.fila}
+## Poemarios {#poemarios-titulo}
+::: {#poemarios}
+:::
+::::
 
-<header class="section-index-intro">
-<p class="eyebrow">Escritura</p>
-<p class="section-index-lead">Narrativa y ensayo para lectura directa, organizados como una biblioteca breve y en crecimiento.</p>
-</header>
+:::: {.fila}
+## Poemas
+::: {#poemas}
+:::
+::::
 
-<section class="section-index-group" aria-labelledby="narrativa-heading">
-<h2 id="narrativa-heading" class="section-index-group-title">Narrativa</h2>
+:::: {.fila}
+## Narrativa {#narrativa-titulo}
+::: {#narrativa}
+:::
+::::
 
-<div class="section-button-list">
-<a class="section-button" href="/literatura/narrativa/la-muerte-de-nicanor.html">
-<span class="section-button-text">
-<span class="section-button-title">La Muerte de Nicanor</span>
-<span class="section-button-meta">Cuento · 2014 · rev. 2017</span>
-</span>
-<span class="section-button-arrow" aria-hidden="true">→</span>
-</a>
+:::: {.fila}
+## Ensayo
+::: {#ensayos}
+:::
+::::
 
-<a class="section-button" href="/literatura/narrativa/business-hotel.html">
-<span class="section-button-text">
-<span class="section-button-title">Business Hotel</span>
-<span class="section-button-meta">Cuento · 2012–2018</span>
-</span>
-<span class="section-button-arrow" aria-hidden="true">→</span>
-</a>
-</div>
-</section>
-
-<section class="section-index-group" aria-labelledby="ensayo-heading">
-<h2 id="ensayo-heading" class="section-index-group-title">Ensayo</h2>
-
-<div class="section-button-list">
-<a class="section-button" href="/literatura/ensayo/sobre-la-ficcion-y-la-invencion.html">
-<span class="section-button-text">
-<span class="section-button-title">Sobre la ficción y la invención</span>
-<span class="section-button-meta">Ensayo</span>
-</span>
-<span class="section-button-arrow" aria-hidden="true">→</span>
-</a>
-</div>
-</section>
-
-<section class="section-index-future" aria-labelledby="literatura-proximamente-heading">
-<h2 id="literatura-proximamente-heading" class="section-index-group-title">Próximamente</h2>
-<p>Poesía · Teatro</p>
-</section>
-
-<p class="section-index-note">Cada obra indica sus condiciones de uso en su propia página. La política actual para nuevos textos literarios es CC BY-NC-ND 4.0.</p>
-
-</div>
+:::: {.fila}
+## Apuntes y traducciones
+::: {#apuntes}
+:::
+::::

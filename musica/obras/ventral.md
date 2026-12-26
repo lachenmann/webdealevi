@@ -19,4 +19,8 @@ license: "CC BY 4.0"
 
 Obra para quinteto de vientos, compuesta en 2022 y revisada en 2023. Fue escrita en memoria de György Ligeti en su centenario y estrenada por el Quinteto de Vientos La Serena en 2022.
 
-[**Abrir partitura PDF**](../../partituras/ventral.pdf)
+::: {.partitura .alta}
+[![Una página de la partitura de Ventral](/assets/partituras/ventral.webp){width="1107" height="1692"}](../../partituras/ventral.pdf)
+:::
+
+[Abrir la partitura completa (PDF)](../../partituras/ventral.pdf)

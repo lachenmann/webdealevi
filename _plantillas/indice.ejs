@@ -1,0 +1,18 @@
+```{=html}
+<ul class="indice list">
+<% for (const item of items) {
+  const meta = item.meta || item;
+  const y = item.year || '';
+  const ye = item['year-end'];
+  const rev = item['revision-year'];
+%>
+<li <%= metadataAttrs(item) %>>
+<a href="<%- item.path %>">
+<span class="indice-anio"><%= y %><% if (ye) { %>–<%= String(ye).slice(2) %><% } %></span>
+<span class="indice-titulo"><%= item.title %></span>
+<span class="indice-nota"><%= item.subtitle || '' %><% if (rev) { %>, revisión de <%= rev %><% } %></span>
+</a>
+</li>
+<% } %>
+</ul>
+```

@@ -1,5 +1,6 @@
 ---
 title: "Imaginación Activa: Una Ventana al Alma"
+subtitle: "Taller en línea, 14 y 21 de marzo"
 type: workshop
 status: published
 event-status: completed
