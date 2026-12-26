@@ -1,0 +1,65 @@
+[
+  {
+    "listing": "/literatura/index.html",
+    "items": [
+      "/literatura/poesia/los-cantos-del-secano.html",
+      "/literatura/poesia/baja-visibilidad.html",
+      "/literatura/poesia/de-material-ligero.html",
+      "/literatura/poesia/cuaderno-de-movimiento.html",
+      "/literatura/poesia/sextina-al-conde-de-oxford.html",
+      "/literatura/poesia/alba-interior.html",
+      "/literatura/poesia/caballo-de-sol.html",
+      "/literatura/narrativa/la-muerte-de-nicanor.html",
+      "/literatura/narrativa/business-hotel.html",
+      "/literatura/ensayo/geografia-del-agua-de-cecilia-palma.html",
+      "/literatura/ensayo/icaros-de-mauricio-alvarez.html",
+      "/literatura/ensayo/analogia-del-absoluto.html",
+      "/literatura/ensayo/acerca-de-la-poesia-de-violeta-parra.html",
+      "/literatura/ensayo/el-color-perdido.html",
+      "/literatura/ensayo/sobre-la-ficcion-y-la-invencion.html",
+      "/literatura/ensayo/arbol-y-ceniza.html",
+      "/literatura/ensayo/sobre-zurita.html",
+      "/literatura/traduccion/pasaje-de-moral-y-dogma.html",
+      "/literatura/apuntes/el-sueno-de-meier.html",
+      "/literatura/apuntes/la-ciudad-invisible.html"
+    ]
+  },
+  {
+    "listing": "/musica/index.html",
+    "items": [
+      "/musica/obras/acquainted-with-the-night.html",
+      "/musica/obras/ventral.html",
+      "/musica/obras/trece-maneras-de-mirar-un-mirlo.html",
+      "/musica/obras/intermezzo-i.html",
+      "/musica/obras/sic-transit.html",
+      "/musica/obras/haiku.html",
+      "/musica/obras/utrefke.html",
+      "/musica/obras/cienaga.html",
+      "/musica/obras/pieza-para-oboe-1.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/literatura/poesia/los-cantos-del-secano.html",
+      "/literatura/poesia/baja-visibilidad.html",
+      "/literatura/poesia/de-material-ligero.html",
+      "/literatura/poesia/cuaderno-de-movimiento.html",
+      "/literatura/ensayo/analogia-del-absoluto.html",
+      "/literatura/ensayo/sobre-la-ficcion-y-la-invencion.html",
+      "/literatura/narrativa/la-muerte-de-nicanor.html",
+      "/literatura/narrativa/business-hotel.html",
+      "/literatura/ensayo/sobre-zurita.html",
+      "/musica/obras/acquainted-with-the-night.html",
+      "/musica/obras/ventral.html",
+      "/musica/obras/trece-maneras-de-mirar-un-mirlo.html",
+      "/musica/obras/cienaga.html"
+    ]
+  },
+  {
+    "listing": "/talleres/index.html",
+    "items": [
+      "/talleres/imaginacion-activa-2026.html"
+    ]
+  }
+]
