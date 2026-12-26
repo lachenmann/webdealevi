@@ -781,8 +781,10 @@ license: "© Alevi Peña"
 
 ## LXVII {#lxvii}
 
+::: {.derecha}
 | recordando a A. Z.
-|
+:::
+
 | Orígenes de la ira:
 | revoltura, involtura que no desciende,
 | envoltura;
@@ -998,7 +1000,7 @@ license: "© Alevi Peña"
 | Larva que se asienta en los disparos del magma.
 | Tendencia vertical que se horizontaliza
 | en un duelo sin espacio
-|                sin campo de batalla;
+|           sin campo de batalla;
 | ritmo subvertido en el anhelo de lugar.
 
 ## LXXXIX {#lxxxix}

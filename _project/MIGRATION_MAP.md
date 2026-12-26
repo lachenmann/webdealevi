@@ -134,7 +134,7 @@ No modificar Pages, DNS, dominio ni `main` durante esta fase. Todo trabajo conti
 
 ## Rediseño de diciembre de 2026
 
-- 17 textos incorporados desde alevipena.blogspot.com. La comparación automática del texto y las sangrías no arrojó diferencias. Falta cotejarlos con la bóveda, que es la fuente canónica.
+- 17 textos incorporados desde alevipena.blogspot.com. La comparación automática del texto y las sangrías no arrojó diferencias. El 26 de diciembre de 2026 se cotejaron con la bóveda 11 de los 18 textos; siete no tienen original localizado en `01 - Obras`.
 - `/investigacion/` redirige a `/literatura/`. Las demás direcciones se conservan.
 - La reseña biográfica pasa de la portada a `/sobre/`.
 - La fuente pública pasa de `quarto-v2` a `main`.

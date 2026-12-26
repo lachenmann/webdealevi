@@ -124,6 +124,9 @@ license: "© Alevi Peña"
 | o no.
 ::::
 
+:::: {.hoja .en-blanco}
+::::
+
 :::: {.hoja}
 | Un espacio duplicado en un fondo de fuerza.
 | laberinto de tierra:
@@ -267,7 +270,7 @@ license: "© Alevi Peña"
 | en las escaramuzas sin sentido
 | La intuición de un plan vital sin nombre
 | que aleja a los seres de sus centros
-| para que los centro vuelvan a ellos
+| para que los centros vuelvan a ellos
 ::::
 
 :::: {.hoja}
@@ -1228,7 +1231,7 @@ license: "© Alevi Peña"
 | intenciones, los
 | dobles propósitos
 | son una contorsión innecesaria: una contención
-| del absurdo hacia una anhelo heredado en fracaso;
+| del absurdo hacia un anhelo heredado en fracaso;
 | cada cima, cada cuesta, cada vaga idea de choque
 | es el quiebre, la mezcla, la rematerialización;
 | derrumbar un muro donde cada fragmento es una

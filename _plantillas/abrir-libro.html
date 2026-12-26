@@ -15,14 +15,14 @@
         hojas = [...d.querySelectorAll('.poemario h2')].map(h => {
           const n = [];
           for (let e = h.nextElementSibling; e && e.tagName !== 'H2'; e = e.nextElementSibling)
-            if (e.classList.contains('versos')) n.push(e);
-          return { id: h.id || h.parentElement.id, num: h.textContent.trim(), versos: n[0] };
-        }).filter(x => x.versos && /^[IVXLC]+$/.test(x.num));
+            if (e.matches('.versos, .derecha')) n.push(e);
+          return { id: h.id || h.parentElement.id, num: h.textContent.trim(), versos: n };
+        }).filter(x => x.versos.length && /^[IVXLC]+$/.test(x.num));
       }
       let h; do { h = hojas[Math.floor(Math.random() * hojas.length)]; } while (h.id === actual);
       actual = h.id;
       const num = document.createElement('p'); num.className = 'numeral'; num.textContent = h.num;
-      caja.replaceChildren(num, document.importNode(h.versos, true));
+      caja.replaceChildren(num, ...h.versos.map(v => document.importNode(v, true)));
       document.getElementById('libro-enlace').href = '/literatura/poesia/de-material-ligero.html#' + h.id;
     } catch (e) { location.href = '/literatura/poesia/de-material-ligero.html'; }
     btn.disabled = false;

@@ -31,7 +31,7 @@ license: "© Alevi Peña"
 ::::: {.poemario .paginas}
 :::: {.hoja}
 | Hoc est ergo magnum signum, in cuius investigatione nonnulli
-| perierunt\[1\]
+| perierunt.\[1\]
 | Rosarium Philosophorum
 |
 | \[1\] (Este es el gran signo en cuya investigación no pocos perecieron)
@@ -443,10 +443,12 @@ license: "© Alevi Peña"
 :::: {.hoja}
 ## LOS MUDOS {#los-mudos}
 
+::: {.derecha}
 | para mi amigo A. U.
 | en toda la profundidad del vínculo
 | y en reconocimiento a su obra homónima.
-|
+:::
+
 | por encima de los rostros desiertos el anhelo
 |
 | los rostros y las manos descabezadas enuncian un color
@@ -627,9 +629,12 @@ license: "© Alevi Peña"
 :::: {.hoja}
 ## TEORÍA DEL ORIGEN {#teoria-del-origen}
 
+::: {.derecha}
 | a mi padre
-|
-| I
+:::
+
+### I {#origen-i}
+
 | Bajo las nubes aparece un cielo inverso,
 | rumores de relieve se filtran por la superficie plana,
 | colinas musitadas emergen
@@ -649,8 +654,9 @@ license: "© Alevi Peña"
 | y que da origen a la costra dura,
 | a la corteza
 | que es la máscara del mundo.
-|
-| II
+
+### II {#origen-ii}
+
 | Sabor único
 | que se transforma en todos los sabores;
 | aromas, olores que pueblan la trama
@@ -668,8 +674,9 @@ license: "© Alevi Peña"
 | ha sido completada
 | los pájaros regurgitan el soplo helado
 | que anuncia el nacimiento de la nieve.
-|
-| III
+
+### III {#origen-iii}
+
 | Labranza ilimitada,
 | una y otra vez el viento
 | que rompe la asfixia
@@ -686,8 +693,9 @@ license: "© Alevi Peña"
 | múltiples apariciones presagian
 | el drama de la vida y la muerte.
 | Semilla que cae en el estiércol.
-|
-| IV
+
+### IV {#origen-iv}
+
 | Densidad creciente,
 | materia cómplice de sus mixturas,
 | sitio exacto para hacer coincidir
@@ -1135,7 +1143,9 @@ license: "© Alevi Peña"
 |   *Equinoccios que son bocanadas.*
 |   *Irregularidad de la dentellada que trasciende el gesto.*
 | Delirio frágil que corre el riesgo de caer en la cordura.
+::::
 
+:::: {.hoja}
 ## ABLUTIO \[3\] {#ablutio-3}
 
 | \[3\] el invierno es una primavera secreta
