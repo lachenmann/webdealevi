@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Catálogo de obras de Alevi Peña, con partituras y grabaciones.">
+<meta name="description" content="Obras y transcripciones de Alevi Peña, con partituras y grabaciones.">
 
 <title>Música – Alevi Peña</title>
 <style>
@@ -41,8 +41,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5f69e9507d56932e4c45a80321be66e6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-318fc8564e8c43c889b7a423fec4b6b7.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-fbdeb4c09eb77b3cb227f9dccf3ede86.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ce3dd9b35c480ce1c841b28c1bb95511.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -98,6 +98,34 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-transcripciones .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-website','listing-lang','listing-format','listing-language','listing-title','listing-subtitle','listing-type','listing-status','listing-author','listing-composer','listing-year','listing-instrumentation','listing-score','listing-description','listing-categories','listing-license','listing-path','listing-outputHref','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-lang","listing-format","listing-language","listing-title","listing-subtitle","listing-type","listing-status","listing-author","listing-composer","listing-year","listing-instrumentation","listing-score","listing-description","listing-categories","listing-license","listing-path","listing-outputHref","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-transcripciones'] = new List('listing-transcripciones', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -131,12 +159,12 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="Música – Alevi Peña">
-<meta property="og:description" content="Catálogo de obras de Alevi Peña, con partituras y grabaciones.">
+<meta property="og:description" content="Obras y transcripciones de Alevi Peña, con partituras y grabaciones.">
 <meta property="og:image" content="https://alevipena.cl/musica/assets/tarjeta.png">
 <meta property="og:site_name" content="Alevi Peña">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:title" content="Música – Alevi Peña">
-<meta name="twitter:description" content="Catálogo de obras de Alevi Peña, con partituras y grabaciones.">
+<meta name="twitter:description" content="Obras y transcripciones de Alevi Peña, con partituras y grabaciones.">
 <meta name="twitter:image" content="https://alevipena.cl/musica/assets/tarjeta.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -205,12 +233,14 @@ window.Quarto = {
 
 
 <div class="entrada">
-<p>Obras de música escrita, de 2002 a hoy. Cada ficha incluye la partitura completa en PDF.</p>
+<p>Obras y transcripciones, de 2002 a hoy. Cada ficha incluye la partitura completa en PDF.</p>
 </div>
+<section id="obras-titulo" class="level2 fila">
+<h2 data-anchor-id="obras-titulo">Obras</h2>
 <div id="listing-obras" class="quarto-listing quarto-listing-container-custom">
 <ul class="indice list">
 
-<li data-index="0" data-categories="bSVDMyVCQXNpY2ElMkNtJUMzJUJBc2ljYSUyMGRlJTIwYyVDMyVBMW1hcmE=" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
+<li data-index="0" data-categories="bSVDMyVCQXNpY2ElMkNtJUMzJUJBc2ljYSUyMGRlJTIwYyVDMyVBMW1hcmE=" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
 <a href="../musica/obras/acquainted-with-the-night.html">
 <span class="indice-anio">2023</span>
 <span class="indice-titulo">Acquainted with the night</span>
@@ -218,7 +248,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="1" data-categories="bSVDMyVCQXNpY2ElMkNxdWludGV0byUyMGRlJTIwdmllbnRvcw==" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
+<li data-index="1" data-categories="bSVDMyVCQXNpY2ElMkNxdWludGV0byUyMGRlJTIwdmllbnRvcw==" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
 <a href="../musica/obras/ventral.html">
 <span class="indice-anio">2022</span>
 <span class="indice-titulo">Ventral</span>
@@ -226,7 +256,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="2" data-categories="bSVDMyVCQXNpY2ElMkNtJUMzJUJBc2ljYSUyMGRlJTIwYyVDMyVBMW1hcmE=" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
+<li data-index="2" data-categories="bSVDMyVCQXNpY2ElMkNtJUMzJUJBc2ljYSUyMGRlJTIwYyVDMyVBMW1hcmE=" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
 <a href="../musica/obras/trece-maneras-de-mirar-un-mirlo.html">
 <span class="indice-anio">2018</span>
 <span class="indice-titulo">Trece maneras de mirar un mirlo</span>
@@ -234,7 +264,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="3" data-categories="bSVDMyVCQXNpY2ElMkNvYm9lJTJDbSVDMyVCQXNpY2ElMjBzb2xpc3Rh" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="31">
+<li data-index="3" data-categories="bSVDMyVCQXNpY2ElMkNvYm9lJTJDbSVDMyVCQXNpY2ElMjBzb2xpc3Rh" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="31">
 <a href="../musica/obras/intermezzo-i.html">
 <span class="indice-anio">2008</span>
 <span class="indice-titulo">Intermezzo I</span>
@@ -242,7 +272,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="4" data-categories="bSVDMyVCQXNpY2ElMkNtJUMzJUJBc2ljYSUyMGRlJTIwYyVDMyVBMW1hcmElMkNwZXJjdXNpJUMzJUIzbg==" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="31">
+<li data-index="4" data-categories="bSVDMyVCQXNpY2ElMkNtJUMzJUJBc2ljYSUyMGRlJTIwYyVDMyVBMW1hcmElMkNwZXJjdXNpJUMzJUIzbg==" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="31">
 <a href="../musica/obras/sic-transit.html">
 <span class="indice-anio">2008</span>
 <span class="indice-titulo">Sic Transit</span>
@@ -250,7 +280,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="5" data-categories="bSVDMyVCQXNpY2ElMkNwZXJjdXNpJUMzJUIzbiUyQ20lQzMlQkFzaWNhJTIwZGUlMjBjJUMzJUExbWFyYQ==" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="31">
+<li data-index="5" data-categories="bSVDMyVCQXNpY2ElMkNwZXJjdXNpJUMzJUIzbiUyQ20lQzMlQkFzaWNhJTIwZGUlMjBjJUMzJUExbWFyYQ==" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="31">
 <a href="../musica/obras/haiku.html">
 <span class="indice-anio">2006</span>
 <span class="indice-titulo">Haiku</span>
@@ -258,7 +288,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="6" data-categories="bSVDMyVCQXNpY2ElMkNjb250cmFiYWpvJTJDbSVDMyVCQXNpY2ElMjBzb2xpc3Rh" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="38">
+<li data-index="6" data-categories="bSVDMyVCQXNpY2ElMkNjb250cmFiYWpvJTJDbSVDMyVCQXNpY2ElMjBzb2xpc3Rh" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="38">
 <a href="../musica/obras/utrefke.html">
 <span class="indice-anio">2006–08</span>
 <span class="indice-titulo">Ütrëfke</span>
@@ -266,7 +296,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="7" data-categories="bSVDMyVCQXNpY2ElMkMlQzMlQjNyZ2FubyUyQ20lQzMlQkFzaWNhJTIwc29saXN0YQ==" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
+<li data-index="7" data-categories="bSVDMyVCQXNpY2ElMkMlQzMlQjNyZ2FubyUyQ20lQzMlQkFzaWNhJTIwc29saXN0YQ==" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
 <a href="../musica/obras/cienaga.html">
 <span class="indice-anio">2005–06</span>
 <span class="indice-titulo">Ciénaga</span>
@@ -274,7 +304,7 @@ window.Quarto = {
 </a>
 </li>
 
-<li data-index="8" data-categories="bSVDMyVCQXNpY2ElMkNvYm9lJTJDbSVDMyVCQXNpY2ElMjBzb2xpc3Rh" data-listing-file-modified-sort="1798315117312" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
+<li data-index="8" data-categories="bSVDMyVCQXNpY2ElMkNvYm9lJTJDbSVDMyVCQXNpY2ElMjBzb2xpc3Rh" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
 <a href="../musica/obras/pieza-para-oboe-1.html">
 <span class="indice-anio">2002</span>
 <span class="indice-titulo">Pieza para oboe Nº 1</span>
@@ -287,6 +317,26 @@ window.Quarto = {
 No hay resultados
 </div>
 </div>
+</section>
+<section id="transcripciones-titulo" class="level2 fila">
+<h2 data-anchor-id="transcripciones-titulo">Transcripciones</h2>
+<div id="listing-transcripciones" class="quarto-listing quarto-listing-container-custom">
+<ul class="indice list">
+
+<li data-index="0" data-categories="bSVDMyVCQXNpY2ElMkN0cmFuc2NyaXBjaSVDMyVCM24lMkNmYWdvdA==" data-listing-file-modified-sort="1798316101119" data-listing-reading-time-sort="1" data-listing-word-count-sort="79">
+<a href="../musica/transcripciones/il-calabrone.html">
+<span class="indice-anio">2026</span>
+<span class="indice-titulo">Il calabrone</span>
+<span class="indice-nota">Antonino Pasculli, transcripción para fagot y piano</span>
+</a>
+</li>
+
+</ul>
+<div class="listing-no-matching d-none">
+No hay resultados
+</div>
+</div>
+</section>
 
 
 
