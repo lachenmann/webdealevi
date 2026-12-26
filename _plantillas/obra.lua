@@ -41,10 +41,10 @@ for _, t in ipairs { "short-story", "essay", "poem", "poetry-book", "note", "tra
 end
 -- Quarto convierte las licencias Creative Commons en su dirección web
 local function licencia(l)
-  local c = l:lower():match("by%-nc%-nd") or l:lower():match("cc by 4") and "by" or l:match("licenses/(by)/")
+  local c = l:lower():match("by%-nc%-nd") or l:lower():match("by%-nc%-sa") or l:lower():match("cc by 4") and "by" or l:match("licenses/(by)/")
   if not c then return "<p>" .. l .. "</p>" end
   return '<p>© Alevi Peña. Licencia <a rel="license" href="https://creativecommons.org/licenses/' .. c ..
-    '/4.0/deed.es">CC ' .. (c == "by" and "BY" or "BY-NC-ND") .. " 4.0</a></p>"
+    '/4.0/deed.es">CC ' .. c:upper() .. " 4.0</a></p>"
 end
 function Pandoc(doc)
   local t = doc.meta.type and pandoc.utils.stringify(doc.meta.type)

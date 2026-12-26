@@ -13,7 +13,7 @@ categories:
   - música
   - transcripción
   - fagot
-license: "Transcripción © Alevi Peña"
+license: "CC BY-NC-SA 4.0"
 ---
 
 Transcripción para fagot y piano, en la menor, de *Le Api*, estudio característico para oboe y piano de Antonino Pasculli (1842–1924). El original está en mi menor. La transcripción parte de la primera edición, publicada por Ricordi hacia 1905, y propone la negra a 110 en lugar de 126.
