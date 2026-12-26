@@ -134,7 +134,7 @@ No modificar Pages, DNS, dominio ni `main` durante esta fase. Todo trabajo conti
 
 ## Rediseño de diciembre de 2026
 
-- 17 textos incorporados desde alevipena.blogspot.com. La comparación automática del texto y las sangrías no arrojó diferencias. El 26 de diciembre de 2026 se cotejaron con la bóveda 11 de los 18 textos; otros cuatro (*Sobre Zurita*, *Árbol y Ceniza*, *El sueño de Meier* y el pasaje de Pike) se cotejaron con originales de OneDrive y del Semillero de la bóveda. Faltan *Violeta Parra*, *Ícaros* y *Geografía del Agua*.
+- 17 textos incorporados desde alevipena.blogspot.com. La comparación automática del texto y las sangrías no arrojó diferencias. El 26 de diciembre de 2026 se cotejaron con la bóveda 11 de los 18 textos; otros cuatro (*Sobre Zurita*, *Árbol y Ceniza*, *El sueño de Meier* y el pasaje de Pike) se cotejaron con originales de OneDrive y del Semillero de la bóveda. *Violeta Parra* e *Ícaros* se cotejaron con los originales de iCloud (`Documents/Escrituras`). Falta solo *Geografía del Agua*.
 - `/investigacion/` redirige a `/literatura/`. Las demás direcciones se conservan.
 - La reseña biográfica pasa de la portada a `/sobre/`.
 - La fuente pública pasa de `quarto-v2` a `main`.

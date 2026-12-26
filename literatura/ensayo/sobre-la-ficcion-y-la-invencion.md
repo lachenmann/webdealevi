@@ -56,5 +56,3 @@ Por lo tanto mi propuesta es que la *invención de la ficción* es un acto funda
 [^13]: Fuentes: http://etimologias.dechile.net/?invento http://etimologias.dechile.net/?inventar
 
 [^14]: Muy notable me parece al respecto, que en español aún conservemos una palabra derivada directamente de este verbo latino y que es sinónima de *encontrar*: el verbo *invenir,* que según la RAE significa «hallar o descubrir».
-
-<p class="literary-rights">© Alevi Peña · CC BY-NC-ND 4.0.</p>
