@@ -7,10 +7,10 @@ author: "Alevi Peña"
 year: 2018
 description: "Presentación y prólogo de la segunda edición de Absolum, de Carlos Lloró."
 categories: [literatura, ensayo]
-license: "CC BY-NC-ND 4.0"
+license: "© Alevi Peña"
 ---
 
-::: {.literary-work}
+::::: {.literary-work}
 ::: {.derecha}
 *«No se puede hablar impersonalmente de nadie.»*
 
@@ -54,7 +54,11 @@ Silvio ve —cree ver— en el laberinto de rosas la palabra latina RES, *cosa*.
 ¿Qué encuentra Sebastián Irolés en el laberinto de Los Pinos? Esa es la invitación que hago aquí, a averiguarlo, a adentrarse en el laberinto, con o sin el hilo de plata de Ariadna, ya que se puede encontrar en sus recovecos, inadvertidamente, el Hilo de Oro del retorno, del camino de vuelta al paraíso perdido.
 
 Alevi Peña - 11-17/09/2018
+
+::: {.procedencia}
+Publicado como prólogo de *Absolum*, de Carlos Lloró (Queltehue Ediciones, 2024).
 :::
+:::::
 
 [^1]: «El problema de los tres cuerpos consiste en determinar, en cualquier instante, las posiciones y velocidades de tres cuerpos, de cualquier masa, sometidos a atracción gravitacional mutua y partiendo de unas posiciones y velocidades dadas (sus condiciones iniciales son 18 valores, consistentes para cada uno de los cuerpos en: sus 3 coordenadas de posición y las tres componentes de su velocidad).» Wikipedia, <https://es.wikipedia.org/wiki/Problema_de_los_tres_cuerpos>.
 
